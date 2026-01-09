@@ -7,7 +7,9 @@
 .container{
     display: flex;
     flex-direction: column;
+    gap:64px;
     background-color: #1F2937;
+    height: 400px;
 }
 
 .header{
@@ -34,3 +36,25 @@ nav a {
     color:white;
 }
 
+/*hero*/
+
+.left .main-text{
+    font-size: 48px;
+    color:#F9FAF8;
+    font-weight: 900;
+}
+
+.left p{
+color:#E5E7EB;
+font-size:18px;
+
+}
+
+.left button{
+    background-color:#3882F6;
+    font-size: 21px;
+    color:white;
+    padding:12px 38px;
+    border-radius: 8px;
+    
+}
